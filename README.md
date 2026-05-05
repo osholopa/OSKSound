@@ -25,4 +25,3 @@ After deployment, the function URL will be output. Visit it to see the music pla
 - `files/`: Contains the music files to be uploaded to blob storage.
 - `terraform/`: Terraform configuration files.
 - `function/`: Azure Function code.
-- `html/`: (Optional) Static HTML if needed.
